@@ -1,4 +1,4 @@
 Primer archivo en el que rastrearemos cambios.
-Segunda línea
+Segunda línea para rastrear cambios
 tercera linea
 4ta línea
